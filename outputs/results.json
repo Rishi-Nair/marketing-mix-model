@@ -1,0 +1,24 @@
+{
+  "weeks": 208,
+  "first_week": "2015-11-23",
+  "last_week": "2019-11-11",
+  "total_revenue": 379005696.6666667,
+  "total_media_spend": 14529098.512313902,
+  "base_share_pct": 82.84794445364196,
+  "media_share_pct": 14.726921161666484,
+  "newsletter_share_pct": 2.42513438469156,
+  "media_roi": 3.84166093299037,
+  "fit_all_weeks": {
+    "r2": 0.9117125316321152,
+    "mape": 6.602912425644587,
+    "nrmse": 0.06728498685092864
+  },
+  "holdout_26_weeks": {
+    "r2": 0.9842555577028125,
+    "mape": 5.030078458215436,
+    "nrmse": 0.04321525810624295
+  },
+  "optimiser_uplift": 12450549.935552143,
+  "optimiser_uplift_pct_of_media_revenue": 22.30646929432837,
+  "optimiser_uplift_pct_of_total_revenue": 3.2850561469270816
+}
