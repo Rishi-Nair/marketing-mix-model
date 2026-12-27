@@ -26,7 +26,7 @@ Two ideas make it work:
 | Facebook | £0.45m | 3% | £11.33 | £3.77 – £16.73 | +50% |
 
 - **83% of revenue is "base"**: it would happen without any of this advertising (brand strength, seasonality, the market). Paid media drives about 15% and the newsletter about 2%. That's normal for an established brand, and it's the first thing an MMM is useful for: knowing how much marketing really moves.
-- **Outdoor is over-funded.** It has the lowest return in every one of the 20 best models, and at today's spend the next pound returns about £0.92.
+- **Outdoor is over-funded.** It has the lowest return in 17 of the 20 best models (search is lowest in the other 3), all 20 advise cutting it, and at today's spend the next pound returns about £0.92.
 - **The small channels are under-funded.** Print and Facebook return more than £10 per £1 but get 8% of the budget between them. Their curves haven't flattened yet.
 - **Search is promising but uncertain.** The models disagree widely on it (£0.73 to £12.70), so it's the best candidate for a proper experiment before a big shift.
 
